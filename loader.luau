@@ -6,6 +6,10 @@ if type(luarmorScriptKey) == "string" and luarmorScriptKey ~= "" then
 	getgenv().__ETHOS_LUARMOR_SCRIPT_KEY = luarmorScriptKey
 end
 
+if type(getgenv().ETHOS_API_BASE_URL) ~= "string" or getgenv().ETHOS_API_BASE_URL == "" then
+	getgenv().ETHOS_API_BASE_URL = "https://vps-c82a2312.vps.ovh.us"
+end
+
 local scripts = {
 	[9931749389] = "https://api.luarmor.net/files/v4/loaders/3361a2d402d20d3ec1073a417c214e94.lua", --// DUNGEON QUEST
 }
